@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+*.save
+monitor-working-backup.py
+metrics.csv
+alerts.csv
